@@ -22,6 +22,34 @@ This repository only hosts the **release builds**. Download the latest version f
 The exe is not code-signed, so Windows SmartScreen may show "Windows protected your PC" the first
 time; choose *More info* → *Run anyway*.
 
+## Multiple Claude accounts
+
+Use more than one Claude account in the launcher, for example *Work* and *Personal*, each in its own terminals at the same time. Your existing sign-in stays as it is: it is listed as **Windows account** and is the default.
+
+**Needs** Claude Code 2.1.268 or newer. The Accounts page can install or update it.
+
+### Add an account
+
+1. Click **Accounts** in the toolbar.
+2. Click **Add account** and give it a name.
+3. Click **Sign in** on the new account. A console window opens and your browser asks you to sign in to Claude. Sign in with the account you want to add; if the browser is already signed in to another one, switch there first.
+4. Close the console window when it has finished. The account shows **Signed in**.
+
+### Use it
+
+- Pick the account in the toolbar, then launch a project. The choice applies to terminals started **from then on**; terminals already running keep their account.
+- **Make default** sets the account the launcher starts with.
+- `ClaudeLauncher.exe --account "Work"` starts the launcher on a given account, so two launcher windows can use two accounts.
+- On the Accounts page you can also check sign-ins, rename, sign out and remove accounts. Removing an account deletes its sign-in, settings and conversation history on this PC.
+
+### Good to know
+
+- An added account starts clean: your personal `~\.claude` skills, agents, hooks, MCP servers, plugins, `CLAUDE.md` and history are not copied to it, and Claude asks you to trust each folder again.
+- Signing out the **Windows account** also signs out your own terminals outside the launcher.
+- The launcher never reads or copies your sign-in details. Claude Code stores them in the account's folder under `%LOCALAPPDATA%\ClaudeLauncher\accounts`, protected by Windows file permissions.
+- The usage panel is shown for the Windows account only.
+- Sign-in uses a Claude subscription. A sign-in does not move to another PC.
+
 ## Requirements
 
 - Windows 10 version 1809 or later, 64-bit.
