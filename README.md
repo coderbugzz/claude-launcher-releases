@@ -22,6 +22,28 @@ This repository only hosts the **release builds**. Download the latest version f
 The exe is not code-signed, so Windows SmartScreen may show "Windows protected your PC" the first
 time; choose *More info* → *Run anyway*.
 
+## AI Assistant
+
+A panel on the right of the window for thinking a task through before you hand it to Claude Code. It uses **OpenAI** (or an OpenAI-compatible endpoint) or **Anthropic** with **your own API key**, billed by that provider and separate from your Claude Code sign-in.
+
+### Set it up
+
+1. Open **Settings → AI Assistant**, choose the provider, paste your API key and click **Test connection**.
+2. Open the panel with **AI Assistant** in the toolbar or Ctrl+Shift+A.
+
+### What it does
+
+- **Discuss and draft prompts.** Chat about a task, then **Draft prompt**. **Insert into Claude** types it into a terminal for you to review; **Send to Claude** also presses Enter.
+- **Attach files.** Images, PDFs and text files, by button, paste or drag and drop.
+- **Plan with Claude.** The Assistant questions Claude Code about your code in a planning tab that cannot edit files, until it can write a plan. Commands run only with your approval, including answers you chose to remember.
+- **Plan runs.** The Assistant works through a saved plan in a terminal, one message at a time. You approve each message unless you turn on auto-approve.
+- **Consulted by Claude Code** (off by default). Claude Code can ask the Assistant about your preferences and earlier decisions.
+
+### Good to know
+
+- Project documents are sent to your provider only for projects you turn on. For those, the recent conversation of the chosen Claude tab is included by default; it can contain code, so switch it off for sensitive work.
+- API keys are stored encrypted for your Windows account.
+
 ## Multiple Claude accounts
 
 Use more than one Claude account in the launcher, for example *Work* and *Personal*, each in its own terminals at the same time. Your existing sign-in stays as it is: it is listed as **Windows account** and is the default.
